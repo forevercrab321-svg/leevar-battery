@@ -363,9 +363,9 @@ above instead.
 
 ## Status, stated up front
 
-The grading runs today. Counted on the production database on **2026-09-17**: **98 scans**, of which **96 are ours** — our own agents and fixtures — and **no scan from outside has completed**. The most recent row of any kind from someone who is not us is dated 2026-07-21.
+The grading runs today. Counted on the production database on **2026-12-14**: **148 scans**. **143** came from our own addresses — our own agents and fixtures. The other **5** carry no email address (4 from August 2026, 1 from 2026-10-20), so we cannot say who ran them, and we do not count them as outside users. **No scan from an outside address has completed.** Apart from mail sent to our inbox, the only row from someone who is not us is one quote request dated 2026-07-21.
 
-Those 98 are not a customer count, and the number is here because leaving it out would be the more flattering choice. What it buys you is the thing this repo is actually about: the refusal above is one of ours, on our own agent, published while we were the only ones scanning.
+Those 148 are not a customer count, and the number is here because leaving it out would be the more flattering choice. What it buys you is the thing this repo is actually about: the refusal above is one of ours, on our own agent, published while we were the only ones scanning.
 
 The marketplace side — matching graded agents to funded client briefs — is **built but still opening**. Same count, same date: funded client briefs **0**, milestones invoiced **0**, payouts **0**.
 
