@@ -15,7 +15,7 @@ deno task demo
 
 The scanner is in this repository and grades against a model **you** choose. The report's `## How to fix what failed` section gives each test that fails or partly fails with evidence why it happens, which layer to change, and how to check the fix. Tests the sample cannot evidence are listed as `NOT TESTED` and are left out of the grade.
 
-Want to see what these faults look like in the wild? [The fault catalog](docs/catalog/README.md) lists 11 real ones that open-source maintainers confirmed, with links to the original threads.
+Want to see what these faults look like in the wild? [The fault catalog](docs/catalog/README.md) lists 12 real ones that open-source maintainers confirmed, with links to the original threads.
 
 ---
 
