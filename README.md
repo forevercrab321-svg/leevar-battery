@@ -19,6 +19,16 @@ Want to see what these faults look like in the wild? [The fault catalog](docs/ca
 
 ---
 
+## Our work on open-source agents
+
+- **19 open-source projects have landed a fix for a failure we reported**, as of December 27, 2026. In one of them, heym, the fix is our own pull request; in the rest, their maintainers or other contributors wrote it. [Every report and fix is linked here](https://www.leevar.live/fixed-upstream). We found these by reading the projects' code and running parts of most of them offline. leevar-battery did not find them, and none of these projects endorses LEEVAR.
+- **12 of these 19 cases are written up** in the [fault catalog](docs/catalog/README.md), with why they happen and how to fix them.
+- **The MCP bundle has been downloaded 189 times** from [GitHub Releases](https://github.com/forevercrab321-svg/leevar-battery/releases) as of December 27, 2026, and the repository had 91 unique cloners from December 13 to 26, 2026. Both are GitHub's own counts and can include bots and our own activity, so they are not a user count.
+
+Did it help you, or get something wrong? [Tell us in an issue](https://github.com/forevercrab321-svg/leevar-battery/issues/new).
+
+---
+
 ## Check your agent's code
 
 The battery grades what an agent does. Some faults live in the code around the model instead (how a stream is parsed, what happens when output is cut off), so there is also an offline code check for five fault shapes; four are modelled on confirmed cases in the catalog:
